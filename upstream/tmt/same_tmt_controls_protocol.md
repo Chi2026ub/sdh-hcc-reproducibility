@@ -1,0 +1,16 @@
+# Same-acquisition RNA–protein comparison in the fixed mitochondrial panels
+
+2026-12-02. The focal SDHC–SDHD result in v31, and the earlier CDAP-versus-DIA comparisons for these controls, are known. This analysis asks how the CDAP-versus-Hu-MaxQuant workflow change behaves in the same frozen controls and on the same endpoint. No Hu contrasts for the control pairs were inspected before specifying the analysis.
+
+## Fixed analysis populations and inputs
+
+- Use the 44 DIA-linked Gao patients and the 108 complete cases in the disjoint Gao complement, exactly as retained in v31 Table S17. The groups share one recruitment lineage and 22 TMT plexes. The four incomplete focal cases outside DIA44 remain excluded so every control can be compared with the target on its own complete patient mask.
+- Reuse the two frozen non-SDH control configuration lists (22 MitoCarta positions and 21 with additional sub-mitochondrial compartment matching). Keep every configuration and the focal result in each tier. Do not extend the list or select controls using the new outcomes. Retain the archived tier/gene order, report unique unordered pairs, and exclude self-pairs and SDH genes as controls.
+- Use the earlier exact RNA and PDC specimen linkage, PDC all-peptide matrix metadata and the verified Hu reporter-channel/tissue bridge. Reconcile focal RNA/CDAP/Hu values against v31 before interpreting controls. Verify one exact gene-symbol entry per source and require each Hu row's primary accession to agree with the uniquely mapped feature annotated in the earlier Gao–Zhu universe. Do not choose between competing rows. Log unavailable/ambiguous genes and patients. Preserve numeric zeros and unavailable values separately, with no imputation.
+- Retain each control's three-source complete observations and evaluate the focal contrast on the identical patients. Require 36/44 and 89/108 (the same minimum relative coverage rounded upward) for inclusion in tier summaries. Show failed controls and their counts.
+
+## Endpoints and limits
+
+- The primary endpoint is the net paired reduction in the rate of strict RNA–protein sign opposition, calculated as CDAP minus Hu MaxQuant. Use the original six-subunit coordinate for the focal C−D target, a 1e−12 sign tolerance, and signed reductions. Report the absolute net change and whether strict CDAP-versus-MaxQuant protein opposition is at least as frequent as focal on the same mask. Record both directions of opposition switching, ties and denominators.
+- Describe magnitude margins of 0.1 and 0.2 log₂ on both protein contrasts. Classify opposition only if both exceed the margin at these nonzero thresholds, while retaining the full complete-case denominator. Margin 0 is the unfiltered strict-sign endpoint. Report the number passing each nonzero margin.
+- Show the eligible pair counts and the extent to which controls meet or exceed the focal signed net reduction, absolute net shift and strict protein opposition on the corresponding mask. These summaries give descriptive context for these two matching panels. Shared patients, overlapping configurations and post-finding focus do not support a population-wide specificity test, empirical P value, a causal processing attribution or an independent cohort claim.

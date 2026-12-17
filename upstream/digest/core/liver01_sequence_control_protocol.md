@@ -1,0 +1,5 @@
+# Leave-one-sequence-out sensitivity in the established liver01 reconstruction
+
+2026-12-02. The prior liver01 C−D reconstructions and purity branches are known. The leave-one-sequence-out results have not been computed. Use the original four complete concordant cases and all 48 already verified fractions. Reuse fixed lot calibration and the measured-m/z, fixed clipping estimator to avoid changing the baseline. Check that the 168 case-stage-contrast rows exactly reproduce the archived source, then remove each retained unmodified SDHC or SDHD sequence one at a time. Keep other selected ions fixed and reapply the same clipping rules and minimum of two common sequences. Restore the omitted sequence before the next run.
+
+Give all signed changes, maximum absolute shift and data sufficiency by case and omitted gene. Any reversal is conditional on that omission and does not imply erroneous peptide assignment. A stable sign under one-at-a-time omissions does not resolve an effect of many sequences or a different acquisition source. The plex was selected in an earlier technical investigation and contains no known CDAP–Hu focal discordance.

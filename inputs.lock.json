@@ -1,0 +1,682 @@
+{
+  "inputs": [
+    {
+      "file": "analysis/gao156_contrasts.tsv",
+      "bytes": 128748,
+      "sha256": "88344b02590157a696292b4493bd2fe019d6e971ac45eb05b941e3dc8b3ddc88"
+    },
+    {
+      "file": "analysis/paired_values.tsv",
+      "bytes": 114966,
+      "sha256": "4fc5f454f57fc2d1698d167c5b88caaed1a9e17d1bce7e83437a928fb5254520"
+    },
+    {
+      "file": "pilot/peptide_spectral_count_reconciliation.tsv",
+      "bytes": 1685353,
+      "sha256": "dc1b4fd23c064e0485663cb56f20cd4cc68725af7443a296eb75917db36e5e28"
+    },
+    {
+      "file": "pilot/protein_complete_occurrence_reconciliation.tsv",
+      "bytes": 279569,
+      "sha256": "a0b59fa880dd2359fa7f097597648e692cec9f9d7de0436bdc0507b1a97601e3"
+    },
+    {
+      "file": "pilot/SEPEP_matrix_reconciliation.tsv",
+      "bytes": 376409,
+      "sha256": "f85e2044dc21debbfe95659c6a4665e7501697259d22036f66235b7173f27b6e"
+    },
+    {
+      "file": "pilot/SEPEP_preFDR_count_reconciliation.tsv",
+      "bytes": 1698345,
+      "sha256": "e18feeb3e7d5e0cd75d145ab392a92e2e86fd311dc4f442b2c7cfb02678f3fc7"
+    },
+    {
+      "file": "tables/Table_S10A_gene_observation_summary.tsv",
+      "bytes": 7287882,
+      "sha256": "0642059fdf00ade57f57b74825784b3d37b16f33db5570973c79f019e1fc103d"
+    },
+    {
+      "file": "tables/Table_S10B_global_observation_summary.tsv",
+      "bytes": 1138,
+      "sha256": "9fe5b74b4917a324e9f7b5abddd1bf485e13e2e4373ba59373cdac59e71c2f19"
+    },
+    {
+      "file": "tables/Table_S10C_PSM_bin_summary.tsv",
+      "bytes": 6304,
+      "sha256": "5f6acd4f8b3d39137873174fad832ed8659bc72c43fd65a8ef21a65d0a706a35"
+    },
+    {
+      "file": "tables/Table_S10D_feature_strata_summary.tsv",
+      "bytes": 8633,
+      "sha256": "e55a55faf08e6ee177721be1db7ddf276b3a09918df57f3368569a4444e0b8e6"
+    },
+    {
+      "file": "tables/Table_S10E_gene_mapping_and_annotations.tsv",
+      "bytes": 789408,
+      "sha256": "7480b2c57532ed187cf12a1a347e7ce06d994e68981c508265ece775e0f1b5c5"
+    },
+    {
+      "file": "tables/Table_S10F_mapping_label_qualification.tsv",
+      "bytes": 1487432,
+      "sha256": "aa6d40bce33415f964328b66944819497fb68beacbfefb25d0ca988ddb291f33"
+    },
+    {
+      "file": "tables/Table_S10G_gene_exclusions.tsv",
+      "bytes": 50929,
+      "sha256": "3208354f8566a68954a9d8e95d6850eec14392ca230735bfbb7724b680c2c345"
+    },
+    {
+      "file": "tables/Table_S10H_within_gene_mapping_sequence_overlaps.tsv",
+      "bytes": 3936,
+      "sha256": "03a10a0a4650bd630d1512f95d8350fba483dd242c6676405fab270f30be2fb7"
+    },
+    {
+      "file": "tables/Table_S11A_SDHD_nested_peer_summary.tsv",
+      "bytes": 3136,
+      "sha256": "ea9effd44827aab60fcdc209344e36e43c26d72340456c0a21b97e00df3d6469"
+    },
+    {
+      "file": "tables/Table_S11B_SDHD_nested_peer_members.tsv",
+      "bytes": 3484160,
+      "sha256": "cafd8f173f306f1d783b1833bd99007d5913e23d000c29ddcb1b727f6e72b504"
+    },
+    {
+      "file": "tables/Table_S11C_SDHD_sample_count_standardization.tsv",
+      "bytes": 542,
+      "sha256": "23105181259d59a20e2e42e0ae40191ca60cfca8c1ba40c6663c166eb592b40e"
+    },
+    {
+      "file": "tables/Table_S12A_SDH_fraction1_technical_summary.tsv",
+      "bytes": 241,
+      "sha256": "a55021884a1eb7e2f4a051612c08e16baf02bf67580a0ab3e598fbb151e86c33"
+    },
+    {
+      "file": "tables/Table_S12B_SDH_spectral_details.tsv",
+      "bytes": 80082,
+      "sha256": "d683161d08b92d6a37ad871058bac7f03a9d7b7c65d8d722bbab2dfc797bd7c8"
+    },
+    {
+      "file": "tables/Table_S13_source_gene_values.tsv",
+      "bytes": 463149,
+      "sha256": "dca17203df8de57cfb5bacbc662f1657e3c82c156e3454bce300d05f4f8002c2"
+    },
+    {
+      "file": "tables/Table_S14_report_quality_recheck.json",
+      "bytes": 2889,
+      "sha256": "dc643e9d2fab44296674b02ca4c5c6c11ac545568baa30c8299ef40e1e97d4e9"
+    },
+    {
+      "file": "tables/Table_S15_RAW_input_hash_recheck.json",
+      "bytes": 1105,
+      "sha256": "8c4a5b87bc272a350d11558116061ab7cd6d21a52e2e60cd339a7b21e46a8ae2"
+    },
+    {
+      "file": "tables/Table_S16_same_TMT_source_summaries.tsv",
+      "bytes": 2590,
+      "sha256": "6929fc36961c6dd96b9456a48a156c3f5de2f28fe0a3c5bef06f5b08fb90eca7"
+    },
+    {
+      "file": "tables/Table_S17_same_TMT_patient_contrasts.tsv",
+      "bytes": 113753,
+      "sha256": "a83b1fa85d7dddd4af3190c551e74c1a690667210dffc1f4fa6b1a9a14cfa48f"
+    },
+    {
+      "file": "tables/Table_S18_same_TMT_case_coverage.tsv",
+      "bytes": 15352,
+      "sha256": "0ee2de810f46aa823d05defe6c0fd91422ab9f065c50dbfa1159e9de576f1cb4"
+    },
+    {
+      "file": "tables/Table_S19A_mitochondrial_RNA_protein_configurations.tsv",
+      "bytes": 16527,
+      "sha256": "9eae2c593d4a69032ed8a27b586f5e9c80dc4df0c216f430b4f7b28061726705"
+    },
+    {
+      "file": "tables/Table_S19B_mitochondrial_RNA_protein_summary.tsv",
+      "bytes": 1049,
+      "sha256": "de8071f50a14531a29ed0b33e28bde07dfb984cbf21c4d2cf62f17b50033abfa"
+    },
+    {
+      "file": "tables/Table_S1_current_mean_inference.tsv",
+      "bytes": 18073,
+      "sha256": "7bae97cf7b861feee504644446728ab4452db7f217a187f593424e5b0d3ead5a"
+    },
+    {
+      "file": "tables/Table_S20_four_export_pairwise_summaries.tsv",
+      "bytes": 1385,
+      "sha256": "4d3e3c1cb8c3dc85bc4f54c92fcd861ee1da0bd6c54c5fc12b9bb6dc4379656a"
+    },
+    {
+      "file": "tables/Table_S21A_unshared_contrasts.tsv",
+      "bytes": 129057,
+      "sha256": "011a734d6933c93628202a026c0be65d244a819d80c9ec827d9d6050b9ad18fa"
+    },
+    {
+      "file": "tables/Table_S21B_unshared_summary.tsv",
+      "bytes": 5606,
+      "sha256": "ce5e0966935d51e8a53e41eabb344fa09ce777605c57b97313863cd4086dadcb"
+    },
+    {
+      "file": "tables/Table_S22A_TMT_controls.tsv",
+      "bytes": 33481,
+      "sha256": "fce1d10f6054b36428711df3362bcda11a52efb66f9e6e0b52baeb600b940e82"
+    },
+    {
+      "file": "tables/Table_S22B_TMT_tiers.tsv",
+      "bytes": 1823,
+      "sha256": "e186a292ba9e1f2c1ff856b6b00737c0c559cc43b110ef10783c81b6ee26dfeb"
+    },
+    {
+      "file": "tables/Table_S23_gap_ranks.tsv",
+      "bytes": 987,
+      "sha256": "a3950c2457f386328e330779ba9e530e236944b5ff706ce999d70714941f8abb"
+    },
+    {
+      "file": "tables/Table_S24_tryptic_restriction.tsv",
+      "bytes": 11911,
+      "sha256": "cd5adadb853fc7f5471d5e80bb823a8af1da9a7749871ab7ee89bb43a55b4bc1"
+    },
+    {
+      "file": "tables/Table_S2_current_direction_inference.tsv",
+      "bytes": 21724,
+      "sha256": "81678ff14ef9388fa09e2aac754edc06b26b27cc8254b7ee48f34b9c6b19b824"
+    },
+    {
+      "file": "tables/Table_S3_matched_inference.tsv",
+      "bytes": 3105,
+      "sha256": "acb51a05f56001df1a8fb4765ab0fcd08520cae639a7ca60ea6144afba665a2e"
+    },
+    {
+      "file": "tables/Table_S4A_platform_summary.tsv",
+      "bytes": 10261,
+      "sha256": "7651ee4def0082685a00342de5a9979de3f8f6cb0cdc90cf78d371b92b0d046a"
+    },
+    {
+      "file": "tables/Table_S4B_pairwise_summary.tsv",
+      "bytes": 6367,
+      "sha256": "c0064ef380ddc5f965fec083b4babe68dfc6c5af099995d94437e16fd0a5c907"
+    },
+    {
+      "file": "tables/Table_S4C_patient_contrasts.tsv",
+      "bytes": 266786,
+      "sha256": "70f16d5f82c3c47ce654ed27a33436d7b19003665506870a2e17cb16298fe846"
+    },
+    {
+      "file": "tables/Table_S5A_focal_stage_summary.tsv",
+      "bytes": 577,
+      "sha256": "b0f46de3ae647477d6caf13f03a96bcf9298daf48bfa8e3bc09f2a3357c819a2"
+    },
+    {
+      "file": "tables/Table_S5B_focal_stage_patient_values.tsv",
+      "bytes": 38468,
+      "sha256": "7ca951de869d3777c3a923e0839c8b05aef08fdd5a3ab704f0b90ae48f45bf44"
+    },
+    {
+      "file": "tables/Table_S6A_four_gene_gap_summary.tsv",
+      "bytes": 859,
+      "sha256": "edb7d874fea18fc2bde7b65e30fdab5849544bc3803bf2b02e59bc9b742433ab"
+    },
+    {
+      "file": "tables/Table_S6B_six_pair_gap_values.tsv",
+      "bytes": 21011,
+      "sha256": "46b31251de2bfa298c1f19c5754fb84a7963cd5a28fafb65801d74b5131cd96f"
+    },
+    {
+      "file": "tables/Table_S6C_SDHD_anchor_patient_values.tsv",
+      "bytes": 4013,
+      "sha256": "8ff7d84626f24e63ff81f2cf239bcf1fa389e62fbb76880db833b9c20f5e98b6"
+    },
+    {
+      "file": "tables/Table_S7A_all_sequence_pair_summary.tsv",
+      "bytes": 132934,
+      "sha256": "287e95cf169bce886a2cff2a1b7a5cede5377252f0a51b84ec9106b144a9f3ea"
+    },
+    {
+      "file": "tables/Table_S7B_all_sequence_pair_values.tsv",
+      "bytes": 4849706,
+      "sha256": "4b95bc6042daef913deaca835e4ca9b8cc8192c242636e173621fb36df8547f5"
+    },
+    {
+      "file": "tables/Table_S7C_CD_sequence_anchored_summary.tsv",
+      "bytes": 129,
+      "sha256": "d8ea10d555b99e3373788ec714a8cd09c3a8bcfff87ccc97e73ae704b4b05974"
+    },
+    {
+      "file": "tables/Table_S7D_paired_precursor_fields.tsv",
+      "bytes": 446460,
+      "sha256": "68e4c5bd883eef5fa5f3931a929eee69d5632651f261a31247544969d8722065"
+    },
+    {
+      "file": "tables/Table_S8A_direct_standardization.tsv",
+      "bytes": 1740,
+      "sha256": "6e6434ec485328641b583eba3e2a2537ec3c4bb5e5133308a5019c0612a700c3"
+    },
+    {
+      "file": "tables/Table_S8B_matched_low_high_summary.tsv",
+      "bytes": 769,
+      "sha256": "10feca37828b36bc0b7c0d510ce08835519324db6f3cc2b340e632ca268475a3"
+    },
+    {
+      "file": "tables/Table_S8C_matched_low_gene_effects.tsv",
+      "bytes": 168255,
+      "sha256": "71bdee5fd87804e928c8b4be5ae2b1053c01128bfbe586f4039bb30b7c41fa0e"
+    },
+    {
+      "file": "tables/Table_S8D_matched_feature_balance.tsv",
+      "bytes": 428,
+      "sha256": "c708e36e6bc8c143ee0cde04a21027d723034b8f88beb78577427beac5f3268a"
+    },
+    {
+      "file": "tables/Table_S8E_locked_low_high_matches.tsv",
+      "bytes": 122613,
+      "sha256": "29cd4b75330593af1a4c4c78f4df13ac43bd94f03c9bcc4d0fc30e047e5d2bb1"
+    },
+    {
+      "file": "tables/Table_S9A_preselected28_SDHD_sequence_coverage.tsv",
+      "bytes": 2304,
+      "sha256": "cdc84abd6cf76950c4ddb8c2de620264de3f49ace61a0956711cba43ebedaa59"
+    },
+    {
+      "file": "tables/Table_S9B_eight_sequence_observation_candidates.tsv",
+      "bytes": 1109,
+      "sha256": "e1a7d7e7f9494e2dbba6375489848c30753ee6c504453680b5b17c8949ee268c"
+    },
+    {
+      "file": "tables/Table_S9C_declared_sample_GEO_author_RAW_bridge.tsv",
+      "bytes": 15641,
+      "sha256": "86ce768b1b6650d77976d8a244b06f668fd09d1d2261e24a224c9ca9dc4ee3a2"
+    },
+    {
+      "file": "tables/Table_S9D_RAW_prefix_exceptions_with_fraction_numbers.tsv",
+      "bytes": 7845,
+      "sha256": "245b261bbda0af1da66e04191bb85f6d1213847b52ae27ee268ea1ad2306228d"
+    },
+    {
+      "file": "tables/Table_S9E_SDH_SEPEP_sequence_dictionary.tsv",
+      "bytes": 2281,
+      "sha256": "b222e354289b9f9398de988d8a28e8a464820a61ff8abba85c1de67d077635e5"
+    },
+    {
+      "file": "templates/manuscript.md.in",
+      "bytes": 32692,
+      "sha256": "e7403bac26b2bb986b39518de8d7b70f4c35045faa81255f0fadf61f52501b68"
+    },
+    {
+      "file": "templates/supplement.md.in",
+      "bytes": 36250,
+      "sha256": "524ec5150f7a261935501553f7cf1ac77bcaeee1cd45513dada5657675fe2c1e"
+    }
+  ],
+  "supplement_tables": [
+    {
+      "description": "Frozen core source means and governing BY42",
+      "group": "historical",
+      "id": "S1",
+      "input": "tables/Table_S1_current_mean_inference.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Frozen core patient directions and governing BY36",
+      "group": "historical",
+      "id": "S2",
+      "input": "tables/Table_S2_current_direction_inference.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Frozen six-contrast Gao156 matched analysis, including Holm6",
+      "group": "historical",
+      "id": "S3",
+      "input": "tables/Table_S3_matched_inference.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "All six contrasts by RNA/CDAP/DIA source in fixed populations",
+      "group": "historical",
+      "id": "S4A",
+      "input": "tables/Table_S4A_platform_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "All six source-comparison contingency counts",
+      "group": "historical",
+      "id": "S4B",
+      "input": "tables/Table_S4B_pairwise_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Patient-specific same-patient contrasts",
+      "group": "historical",
+      "id": "S4C",
+      "input": "tables/Table_S4C_patient_contrasts.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "All six first/final/CDAP comparisons in common41",
+      "group": "historical",
+      "id": "S5A",
+      "input": "tables/Table_S5A_focal_stage_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Patient-specific processing-stage contrast values",
+      "group": "historical",
+      "id": "S5B",
+      "input": "tables/Table_S5B_focal_stage_patient_values.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Four-subunit source-gap summaries",
+      "group": "historical",
+      "id": "S6A",
+      "input": "tables/Table_S6A_four_gene_gap_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "All six patient-specific source-pair gaps",
+      "group": "historical",
+      "id": "S6B",
+      "input": "tables/Table_S6B_six_pair_gap_values.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "SDHD-versus-other-three patient anchors",
+      "group": "historical",
+      "id": "S6C",
+      "input": "tables/Table_S6C_SDHD_anchor_patient_values.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "All within-subunit sequence-pair summaries",
+      "group": "historical",
+      "id": "S7A",
+      "input": "tables/Table_S7A_all_sequence_pair_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "All within-subunit sequence-pair values",
+      "group": "historical",
+      "id": "S7B",
+      "input": "tables/Table_S7B_all_sequence_pair_values.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "C-D sequence-anchored summary",
+      "group": "historical",
+      "id": "S7C",
+      "input": "tables/Table_S7C_CD_sequence_anchored_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Paired precursor log2 changes by sequence and report field",
+      "group": "historical",
+      "id": "S7D",
+      "input": "tables/Table_S7D_paired_precursor_fields.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Gao direct signal/transmembrane standardization",
+      "group": "historical",
+      "id": "S8A",
+      "input": "tables/Table_S8A_direct_standardization.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Gao matched low/high-coverage summary",
+      "group": "historical",
+      "id": "S8B",
+      "input": "tables/Table_S8B_matched_low_high_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Gao matched gene-specific results",
+      "group": "historical",
+      "id": "S8C",
+      "input": "tables/Table_S8C_matched_low_gene_effects.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Gao residual feature balance",
+      "group": "historical",
+      "id": "S8D",
+      "input": "tables/Table_S8D_matched_feature_balance.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Gao fixed matching pairs",
+      "group": "historical",
+      "id": "S8E",
+      "input": "tables/Table_S8E_locked_low_high_matches.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Jiang preselected28 sequence coverage",
+      "group": "historical",
+      "id": "S9A",
+      "input": "tables/Table_S9A_preselected28_SDHD_sequence_coverage.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Jiang eight sequence-observation candidates",
+      "group": "historical",
+      "id": "S9B",
+      "input": "tables/Table_S9B_eight_sequence_observation_candidates.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Jiang original author/GEO/tissue/RAW-inventory bridge",
+      "group": "historical",
+      "id": "S9C",
+      "input": "tables/Table_S9C_declared_sample_GEO_author_RAW_bridge.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Jiang original RAW-prefix exceptions",
+      "group": "historical",
+      "id": "S9D",
+      "input": "tables/Table_S9D_RAW_prefix_exceptions_with_fraction_numbers.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "SDH SEPEP sequence dictionary",
+      "group": "historical",
+      "id": "S9E",
+      "input": "tables/Table_S9E_SDH_SEPEP_sequence_dictionary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "All genes, source scopes and aggregation branches",
+      "group": "historical",
+      "id": "S10A",
+      "input": "tables/Table_S10A_gene_observation_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Proteome export global summaries",
+      "group": "historical",
+      "id": "S10B",
+      "input": "tables/Table_S10B_global_observation_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Protein spectral-count strata",
+      "group": "historical",
+      "id": "S10C",
+      "input": "tables/Table_S10C_PSM_bin_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Sequence/TM/MitoCarta strata",
+      "group": "historical",
+      "id": "S10D",
+      "input": "tables/Table_S10D_feature_strata_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Exact gene mapping and annotation features",
+      "group": "historical",
+      "id": "S10E",
+      "input": "tables/Table_S10E_gene_mapping_and_annotations.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Mapping-label duplicate/conflict qualification",
+      "group": "historical",
+      "id": "S10F",
+      "input": "tables/Table_S10F_mapping_label_qualification.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Excluded genes and reasons",
+      "group": "historical",
+      "id": "S10G",
+      "input": "tables/Table_S10G_gene_exclusions.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Within-gene mapped-sequence overlaps",
+      "group": "historical",
+      "id": "S10H",
+      "input": "tables/Table_S10H_within_gene_mapping_sequence_overlaps.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "All nested SDHD peer comparisons",
+      "group": "historical",
+      "id": "S11A",
+      "input": "tables/Table_S11A_SDHD_nested_peer_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "All nested SDHD peer members",
+      "group": "historical",
+      "id": "S11B",
+      "input": "tables/Table_S11B_SDHD_nested_peer_members.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "SDHD sample/count-standardized references",
+      "group": "historical",
+      "id": "S11C",
+      "input": "tables/Table_S11C_SDHD_sample_count_standardization.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "SDH fraction 1 technical summary",
+      "group": "pilot",
+      "id": "S12A",
+      "input": "tables/Table_S12A_SDH_fraction1_technical_summary.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "SDH candidate spectral details and branch masks",
+      "group": "pilot",
+      "id": "S12B",
+      "input": "tables/Table_S12B_SDH_spectral_details.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Retained source values, transformations and selection flags",
+      "group": "pilot",
+      "id": "S13",
+      "input": "tables/Table_S13_source_gene_values.tsv",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "DIA report and precursor matrix recheck with input identities",
+      "group": "report",
+      "id": "S14",
+      "input": "tables/Table_S14_report_quality_recheck.json",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "description": "Complete RAW input checksum recheck",
+      "group": "inputs",
+      "id": "S15",
+      "input": "tables/Table_S15_RAW_input_hash_recheck.json",
+      "stage": "Frozen analysis output or evidence receipt, parsed and exported by Python"
+    },
+    {
+      "id": "S16",
+      "description": "Same-acquisition TMT opposition and margin summaries",
+      "input": "tables/Table_S16_same_TMT_source_summaries.tsv",
+      "group": "followup",
+      "stage": "Python analysis from archived patient values and public or frozen source exports"
+    },
+    {
+      "id": "S17",
+      "description": "Same-acquisition patient-level SDH contrasts",
+      "input": "tables/Table_S17_same_TMT_patient_contrasts.tsv",
+      "group": "followup",
+      "stage": "Python analysis from archived patient values and public or frozen source exports"
+    },
+    {
+      "id": "S18",
+      "description": "Eligibility and export coverage by frozen Gao patient",
+      "input": "tables/Table_S18_same_TMT_case_coverage.tsv",
+      "group": "followup",
+      "stage": "Python analysis from archived patient values and public or frozen source exports"
+    },
+    {
+      "id": "S19A",
+      "description": "Endpoint-aligned mitochondrial comparison configurations",
+      "input": "tables/Table_S19A_mitochondrial_RNA_protein_configurations.tsv",
+      "group": "followup",
+      "stage": "Python analysis from archived patient values and public or frozen source exports"
+    },
+    {
+      "id": "S19B",
+      "description": "Endpoint-aligned mitochondrial tier summaries and margins",
+      "input": "tables/Table_S19B_mitochondrial_RNA_protein_summary.tsv",
+      "group": "followup",
+      "stage": "Python analysis from archived patient values and public or frozen source exports"
+    },
+    {
+      "id": "S20",
+      "description": "All six contrasts across linked RNA, CDAP, MaxQuant and DIA",
+      "input": "tables/Table_S20_four_export_pairwise_summaries.tsv",
+      "group": "followup",
+      "stage": "Python analysis from archived patient values and public or frozen source exports"
+    },
+    {
+      "id": "S21A",
+      "description": "Paired CDAP all-peptide and unshared contrasts",
+      "input": "tables/Table_S21A_unshared_contrasts.tsv",
+      "group": "followup",
+      "stage": "Archived sensitivity records with patient or panel checks where applicable"
+    },
+    {
+      "id": "S21B",
+      "description": "Six contrasts under three simultaneous protein margins",
+      "input": "tables/Table_S21B_unshared_summary.tsv",
+      "group": "followup",
+      "stage": "Archived sensitivity records with patient or panel checks where applicable"
+    },
+    {
+      "id": "S22A",
+      "description": "TMT control and focal results on identical patient sets",
+      "input": "tables/Table_S22A_TMT_controls.tsv",
+      "group": "followup",
+      "stage": "Archived sensitivity records with patient or panel checks where applicable"
+    },
+    {
+      "id": "S22B",
+      "description": "TMT panel coverage, thresholds and control comparisons",
+      "input": "tables/Table_S22B_TMT_tiers.tsv",
+      "group": "followup",
+      "stage": "Archived sensitivity records with patient or panel checks where applicable"
+    },
+    {
+      "id": "S23",
+      "description": "Relative order of the four subunit gaps",
+      "input": "tables/Table_S23_gap_ranks.tsv",
+      "group": "followup",
+      "stage": "Archived sensitivity records with patient or panel checks where applicable"
+    },
+    {
+      "id": "S24",
+      "description": "All four reporter-ion restriction branches, liver01",
+      "input": "tables/Table_S24_tryptic_restriction.tsv",
+      "group": "followup",
+      "stage": "Archived sensitivity records with patient or panel checks where applicable"
+    }
+  ]
+}
